@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Neighbourhood</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="bar">
+        <div id="root-title" class="root-title"></div>
+        <div class="controls">
+          <div class="stepper" role="group" aria-label="Hops">
+            <button id="hops-down" type="button" title="Fewer hops" aria-label="Fewer hops">−</button>
+            <span id="hops">2 hops</span>
+            <button id="hops-up" type="button" title="More hops" aria-label="More hops">+</button>
+          </div>
+          <div class="segmented" role="group" aria-label="View">
+            <button id="view-graph" type="button">Graph</button>
+            <button id="view-list" type="button">List</button>
+          </div>
+          <label class="toggle" title="Include journal pages">
+            <input id="journals" type="checkbox" /> Journals
+          </label>
+          <button id="refresh" type="button" class="icon" title="Reload references" aria-label="Reload references">⟳</button>
+        </div>
+      </header>
+      <main class="content">
+        <div id="graph" class="graph"></div>
+        <div id="list" class="list" hidden></div>
+        <div id="message" class="message" hidden></div>
+      </main>
+      <footer class="bar foot">
+        <span id="status"></span>
+        <span class="legend" title="Arrows point from the page that contains the link to the page it links to. Hover a page to highlight its shortest paths to the open page. Shift-click opens in the sidebar.">A → B: A links to B</span>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

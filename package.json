@@ -1,0 +1,32 @@
+{
+  "name": "logseq-page-neighbourhood",
+  "version": "0.1.0",
+  "description": "A floating panel showing the N-hop reference neighbourhood of the open page, as a force graph or a list.",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.html",
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "logseq": {
+    "id": "page-neighbourhood",
+    "title": "Page Neighbourhood",
+    "icon": "./icon.svg",
+    "main": "dist/index.html"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@logseq/libs": "file:vendor/logseq-libs",
+    "force-graph": "1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "6.0.3",
+    "vite": "8.3.8"
+  }
+}

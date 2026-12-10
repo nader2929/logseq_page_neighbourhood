@@ -1,0 +1,3 @@
+node_modules/
+# Only the top-level build output: vendor/logseq-libs/dist/ must be committed.
+/dist/
